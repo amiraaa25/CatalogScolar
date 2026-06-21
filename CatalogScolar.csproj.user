@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AbsenteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EleviForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="IstoricForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MateriiForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MeniuPrincipalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NoteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotificariForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProfesoriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RapoarteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
